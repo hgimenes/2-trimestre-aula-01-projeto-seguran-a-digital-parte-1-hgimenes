@@ -1,0 +1,24 @@
+/* Variáveis */
+:root {
+--primary-color: #026773;
+--secondary-color:#3CA6A6;
+--text-color:#53202e;
+--background-color: #144185;
+--button-hover:#012540;
+--font-body: "Chocolate Classical Sans", serif;
+--font-titulo: "Rakkas", serif;
+}
+/ *Reset* /
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: var(--font-body);
+}
+
+/ *Corpo da página"*/
+body {
+background-color: var-background-color);
+color: var--text-color);
+line-height: 1.6;
+}
